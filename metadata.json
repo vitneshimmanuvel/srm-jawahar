@@ -1,0 +1,9 @@
+{
+  "name": "SRM Sweets & Cakes Portal",
+  "description": "Unified Task Management, HR, and Analytics Portal for SRM Sweets & Cakes.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
